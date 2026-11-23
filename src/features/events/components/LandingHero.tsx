@@ -11,7 +11,7 @@ export function LandingHero({ onQuickDemo }: LandingHeroProps) {
     <section className="text-center max-w-4xl mx-auto space-y-6">
       <div className="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-amber-100 dark:bg-amber-950/60 text-amber-800 dark:text-amber-300 text-xs font-semibold uppercase tracking-wider border border-amber-300/40 dark:border-amber-700/40">
         <Sparkles className="w-3.5 h-3.5 text-amber-600 dark:text-amber-400" />
-        <span>PromptWars Virtual Challenge 5</span>
+        <span>Grounded GenAI Event Planner</span>
       </div>
 
       <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-stone-900 dark:text-stone-50 leading-[1.15]">

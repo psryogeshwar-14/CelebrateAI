@@ -15,7 +15,7 @@ export function Footer() {
               Celebrate<span className="text-amber-600">AI</span>
             </span>
             <span className="text-xs text-stone-500 dark:text-stone-400">
-              © {new Date().getFullYear()} PromptWars Virtual Challenge 5
+              © {new Date().getFullYear()} CelebrateAI. All rights reserved.
             </span>
           </div>
 

@@ -4,7 +4,7 @@ import type { EventPlanningInput } from '@/lib/engine/types';
 import { generateGroundedAssistantReply } from '@/lib/ai/gemini-client';
 import { formatINR, calculateProgress } from '@/lib/utils/deterministic';
 
-describe('PromptWars Final Verification: 16-Step User Journey', () => {
+describe('CelebrateAI Final Verification: 16-Step User Journey', () => {
   it('executes steps 3 to 10 with mathematical precision and grounded assistant interaction', async () => {
     // ------------------------------------------------------------------------
     // Step 3: Generate a wedding plan for 150 guests, ₹5,00,000, Bengaluru.
