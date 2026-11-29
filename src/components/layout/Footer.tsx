@@ -19,13 +19,9 @@ export function Footer() {
             </span>
           </div>
 
-          {/* Prompt Tech Stack Credit */}
-          <div className="text-xs text-stone-500 dark:text-stone-400 max-w-xl">
-            Built with <span className="font-medium text-stone-700 dark:text-stone-300">Google Antigravity</span>,{' '}
-            <span className="font-medium text-stone-700 dark:text-stone-300">Gemini 3.8 Flash</span>,{' '}
-            <span className="font-medium text-stone-700 dark:text-stone-300">Next.js 14 App Router</span>,{' '}
-            <span className="font-medium text-stone-700 dark:text-stone-300">Supabase Postgres</span>, and{' '}
-            <span className="font-medium text-stone-700 dark:text-stone-300">Google Cloud Run</span>.
+          {/* Developer Credit */}
+          <div className="text-xs text-stone-500 dark:text-stone-400">
+            Developer <span className="font-semibold text-stone-700 dark:text-stone-300">PSR YOGESHWAR</span>
           </div>
         </div>
       </div>
