@@ -21,7 +21,7 @@ export function Footer() {
 
           {/* Developer Credit */}
           <div className="text-xs text-stone-500 dark:text-stone-400">
-            Developer <span className="font-semibold text-stone-700 dark:text-stone-300">PSR YOGESHWAR</span>
+            Developer <span className="font-semibold text-stone-700 dark:text-stone-300">Bharat</span>
           </div>
         </div>
       </div>
